@@ -1,8 +1,10 @@
-# ![Torus · A native LaTeX editor for Mac and iPad](images/torus.png)
+![Torus · A native LaTeX editor for Mac and iPad](images/torus.png)
+
+# Write LaTeX and preview PDFs offline
 
 <img align="left" src="images/app-icon.png" width="72" alt="">
 
-**Torus is a native LaTeX editor for Mac and iPad.** Write equations, cite papers and preview the PDF beside your source. The built-in compiler, **[Trefoil](#trefoil)**, is a LaTeX engine written in Rust. It runs offline with the fonts and packages that ship with Torus.
+**Torus is a native LaTeX editor for Mac and iPad.** Edit equations, cite papers and jump from a line in the PDF to its LaTeX source. The built-in compiler, **[Trefoil](#trefoil)**, is a LaTeX engine written in Rust. It runs offline with the fonts and packages that ship with Torus.
 
 <p align="center">
   <a href="#download-torus-10"><strong>Download Torus 1.0</strong></a> &nbsp; · &nbsp;
