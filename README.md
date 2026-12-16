@@ -10,21 +10,25 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ChristosBouronikos/Torus-Downloads/releases"><strong>Releases</strong></a> ·
+  <a href="https://github.com/ChristosBouronikos/Torus-Downloads/releases/tag/v1.0"><strong>Get Torus 1.0</strong></a> ·
   <a href="#try-an-equation">Try an equation</a> ·
   <a href="https://github.com/ChristosBouronikos/Torus-Downloads/issues">Report a problem</a>
 </p>
 
 ![Torus on Mac showing lecture notes, a section outline, a preview of a limit and the typeset PDF](images/torus-mac.webp)
 
-## Torus 1.0 availability
+## Download Torus 1.0
 
-The first release is in preparation. The [Releases page](https://github.com/ChristosBouronikos/Torus-Downloads/releases) will list both downloads and their SHA-256 checksums when they are available.
-
-| Package | Requirements |
+| Download | Requirements |
 | --- | --- |
-| Mac · Apple silicon | macOS 26 or later on an M-series Mac. The build is ad hoc signed and lacks Apple notarization. |
-| iPad Simulator · Apple silicon | Xcode on an Apple silicon Mac with an iPadOS 26 or later simulator runtime. This package runs only in Simulator. |
+| [Mac · Apple silicon](https://github.com/ChristosBouronikos/Torus-Downloads/releases/download/v1.0/Torus-1.0-macOS-arm64.zip) | macOS 26 or later on an M-series Mac |
+| [iPad Simulator · Apple silicon](https://github.com/ChristosBouronikos/Torus-Downloads/releases/download/v1.0/Torus-1.0-iPad-Simulator-arm64.zip) | Xcode on an Apple silicon Mac with an iPadOS 26 or later simulator runtime |
+
+**Mac** · Unzip the download, move Torus to Applications and open it. This build is ad hoc signed and lacks Apple notarization. Gatekeeper may block the first launch.
+
+**iPad Simulator** · Open an iPad in Xcode’s Simulator and drag the unzipped app onto it. This package runs only in Simulator. Physical iPads require a separately signed device build.
+
+[SHA-256 checksums](https://github.com/ChristosBouronikos/Torus-Downloads/releases/download/v1.0/SHA256SUMS.txt) · [Release notes and verification](https://github.com/ChristosBouronikos/Torus-Downloads/releases/tag/v1.0)
 
 ## From a first draft to a paper
 
